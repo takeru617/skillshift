@@ -1,0 +1,86 @@
+.offersContainer {
+  max-width: 1780px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.offerMainTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 120%;
+  margin-bottom: 15px;
+}
+
+.offersItem {
+  margin-bottom: 15px;
+}
+
+.offersTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 100%;
+  margin-bottom: 15px;
+}
+
+.offersText {
+  font-size: 0.625rem;
+}
+
+@media (min-width: 1440px) {
+  .offersContainer {
+    max-width: 1194px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px 40px;
+  }
+
+  .offerMainTitle {
+    font-size: 1.5rem;
+    margin-bottom: 70px;
+  }
+
+  .offersItem {
+    margin-bottom: 40px;
+  }
+
+  .offersTitle {
+    font-size: 1.5rem;
+    margin-bottom: 35px;
+  }
+
+  .offersText {
+    font-size: 1.25rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .offersStyled {
+    padding: 39px 10px 80px 10px;
+  }
+  .offersContainer {
+    max-width: 1780px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .offerMainTitle {
+    font-size: 2.25rem;
+    margin-bottom: 70px;
+  }
+
+  .offersItem {
+    margin-bottom: 40px;
+  }
+
+  .offersTitle {
+    font-size: 24px;
+    margin-bottom: 35px;
+  }
+
+  .offersText {
+    font-size: 1.75rem;
+  }
+}

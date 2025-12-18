@@ -1,0 +1,151 @@
+.aboutStyled {
+  display: flex;
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.aboutList {
+  display: flex;
+  width: 100%;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.aboutItem {
+  text-align: center;
+}
+
+.aboutCardContent {
+  display: flex;
+  justify-content: center;
+
+  flex-direction: column;
+  padding: 17px 32px;
+  width: 299px;
+  min-height: 201px;
+
+  border-radius: 20px;
+  border: 1px solid #3b46e0;
+  background-color: #fff;
+}
+
+.aboutCardIcon {
+  margin-bottom: 12px;
+}
+
+.aboutCardIcon svg {
+  width: 54px;
+  height: 37px;
+}
+
+.aboutCardTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #3b46e0;
+  text-align: left;
+  margin-bottom: 12px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+
+.aboutCardText {
+  font-size: 1rem;
+  line-height: 160%;
+  text-align: left;
+  letter-spacing: 0%;
+}
+
+@media (min-width: 768px) {
+  .aboutStyled {
+    padding: 110px 0 140px 0;
+  }
+
+  .aboutList {
+    gap: 20px;
+  }
+
+  .aboutCardIcon svg {
+    width: 37px;
+    height: 32px;
+  }
+
+  .aboutCardContent {
+    padding: 30px 22px;
+    width: 213px;
+    min-height: 138px;
+  }
+
+  .aboutCardIcon {
+    margin-bottom: 25px;
+  }
+
+  .aboutCardTitle {
+    font-size: 0.8125rem;
+    margin-bottom: 10px;
+  }
+
+  .aboutCardText {
+    font-size: 0.625rem;
+  }
+}
+
+@media (min-width: 1440px) {
+  .aboutStyled {
+    padding: 156px 0 177px 0;
+  }
+
+  .aboutList {
+    gap: 20px;
+  }
+
+  .aboutCardIcon svg {
+    width: 54px;
+    height: 51px;
+  }
+
+  .aboutCardContent {
+    padding: 40px 32px;
+    width: 357px;
+    min-height: 214px;
+  }
+
+  .aboutCardIcon {
+    margin-bottom: 60px;
+  }
+
+  .aboutCardTitle {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .aboutCardText {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  .aboutStyled {
+    padding: 300px 0 234px 0;
+  }
+
+  .aboutCardContent {
+    padding: 80px 40px;
+    width: 512px;
+    min-height: 332px;
+  }
+
+  .aboutCardIcon {
+    margin-bottom: 60px;
+  }
+
+  .aboutCardTitle {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .aboutCardText {
+    font-size: 1.25rem;
+  }
+}

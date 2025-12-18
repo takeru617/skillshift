@@ -1,0 +1,40 @@
+.mainStyled {
+  background-color: rgba(64, 64, 64, 0.05);
+}
+
+.mainContainer {
+  max-width: 1780px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.mainInner {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 768px) {
+  .mainContainer {
+    max-width: 761px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .mainContainer {
+    max-width: 1194px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+}
+
+@media (min-width: 1920px) {
+  .mainContainer {
+    max-width: 1780px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,275 @@
+.lastStyled {
+  display: flex;
+  background-color: #fff;
+  margin: 80px 0 80px 0;
+
+  border-radius: 50px;
+  padding-top: 57.5px;
+  flex-direction: column;
+}
+
+.lastTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 1.875rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 15px;
+}
+
+.lastTitle span {
+  color: #3b46e0;
+}
+
+.lastText {
+  font-size: 1rem;
+  line-height: 150%;
+  letter-spacing: 0%;
+  margin-bottom: 35px;
+  color: #404040;
+  max-width: 298px;
+}
+
+.lastContent {
+  padding: 20px 29px;
+  text-align: center;
+
+  max-width: 1158px;
+
+  position: relative;
+  z-index: 1;
+}
+
+.lastButton {
+  padding: 15px 32px;
+  min-height: 61px;
+  color: #fff;
+
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  font-size: 0.75rem;
+  line-height: 100%;
+  letter-spacing: 0%;
+  background-color: #3b46e0;
+  display: inline-block;
+  border-radius: 100px;
+
+  &:hover {
+    opacity: 0.9;
+  }
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.lastArrowImage {
+  position: absolute;
+  right: 80px;
+  bottom: 80px;
+  z-index: 10;
+  display: none;
+}
+
+.lastArrowImageSmall {
+  position: absolute;
+  bottom: 65px;
+  right: 0;
+}
+
+.lastArrowImageTablet {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .lastStyled {
+    flex-direction: row;
+    position: relative;
+    padding-top: 0;
+  }
+
+  .lastTitle {
+    font-size: 1.625rem;
+    margin-bottom: 20px;
+    max-width: 565px;
+    width: 100%;
+  }
+
+  .lastText {
+    font-size: 0.9375rem;
+    margin-bottom: 55px;
+    max-width: 481px;
+  }
+
+  .lastContent {
+    padding: 110px 20px;
+    text-align: left;
+  }
+
+  .lastButton {
+    padding: 16px 40px;
+    font-size: 0.75rem;
+  }
+
+  .lastImage {
+    position: absolute;
+    bottom: 20px;
+    right: -20px;
+    z-index: 100;
+    align-self: flex-end;
+  }
+
+  .lastImage img {
+    width: 339px;
+    height: 289px;
+    object-fit: cover;
+  }
+
+  .lastArrowImageSmall svg {
+    display: none;
+  }
+
+  .lastArrowImage {
+    display: none;
+    width: 135px;
+    height: auto;
+
+    bottom: 100px;
+    right: 180px;
+    object-fit: cover;
+    image-rendering: crisp-edges;
+  }
+
+  .lastArrowImageTablet {
+    position: absolute;
+    right: 180px;
+    bottom: 120px;
+    display: block;
+  }
+
+  .lastArrowImageTablet svg {
+    width: 130px;
+    height: auto;
+    object-fit: cover;
+  }
+}
+
+@media (min-width: 1440px) {
+  .lastStyled {
+    flex-direction: row;
+    position: relative;
+  }
+
+  .lastTitle {
+    font-size: 2.375rem;
+    margin-bottom: 40px;
+    max-width: 770px;
+    width: 100%;
+  }
+
+  .lastText {
+    font-size: 1.25rem;
+    margin-bottom: 41px;
+    max-width: 590px;
+  }
+
+  .lastContent {
+    padding: 119px 54px;
+    text-align: left;
+  }
+
+  .lastButton {
+    padding: 16px 40px;
+    font-size: 1rem;
+  }
+
+  .lastImage {
+    position: absolute;
+    bottom: 0;
+    right: 30px;
+    z-index: 10;
+    align-self: flex-end;
+  }
+
+  .lastImage img {
+    width: 416px;
+    height: 355px;
+    object-fit: cover;
+  }
+
+  .lastArrowImageSmall svg {
+    display: none;
+  }
+
+  .lastArrowImage {
+    width: 271px;
+    height: 166px;
+    display: block;
+    bottom: 100px;
+    right: 180px;
+    object-fit: contain;
+  }
+
+  .lastArrowImageTablet {
+    display: none;
+  }
+}
+
+@media (min-width: 1920px) {
+  .lastStyled {
+    flex-direction: row;
+  }
+
+  .lastTitle {
+    font-size: 3rem;
+    margin-bottom: 40px;
+  }
+
+  .lastText {
+    font-size: 1.875rem;
+    margin-bottom: 80px;
+    max-width: none;
+  }
+
+  .lastContent {
+    padding: 125px 0 125px 80px;
+    text-align: left;
+  }
+
+  .lastButton {
+    padding: 16px 40px;
+    font-size: 1.5rem;
+  }
+
+  .lastImage {
+    margin-left: -100px;
+    z-index: 10;
+  }
+
+  .lastImage img {
+    width: 642px;
+    height: 583px;
+    object-fit: cover;
+  }
+
+  .lastArrowImage {
+    z-index: 1000;
+    height: 100%;
+    bottom: -140px;
+    object-fit: contain;
+    width: 565px;
+    right: 35px;
+  }
+
+  .lastArrowImage img {
+    width: 565px;
+  }
+
+  .lastArrowImageSmall svg {
+    display: none;
+  }
+
+  .lastArrowImageTablet svg {
+    display: none;
+  }
+}

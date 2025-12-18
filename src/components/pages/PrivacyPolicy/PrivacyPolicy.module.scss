@@ -1,0 +1,181 @@
+.closeIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.privacyHeader {
+  width: 90%;
+}
+.headerWrapper {
+  width: 100%;
+  display: flex;
+}
+
+.privacyStyled {
+  padding-top: 30px;
+  background-color: #fff;
+
+  border-radius: 8px;
+}
+
+.privacyContainer {
+  max-width: 1780px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.privacyArrowLink {
+  display: block;
+}
+
+.privacyInner {
+  padding: 0;
+}
+
+.privacyInner ul {
+  list-style: none;
+  padding: 0;
+}
+
+.privacyItem {
+  margin-bottom: 15px;
+}
+
+.privacyInner h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.875rem;
+  line-height: 120%;
+  margin-bottom: 15px;
+}
+
+.privacyText {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.625rem;
+  line-height: 150%;
+  color: #000000;
+}
+
+.privacyUpdatedAt {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 150%;
+}
+
+.privacyHeadTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  margin-bottom: 15px;
+}
+
+.privacyHeadText {
+  font-weight: 500;
+  font-size: 0.625rem;
+  line-height: 150%;
+  margin-bottom: 15px;
+}
+
+@media (min-width: 1440px) {
+  .privacyStyled {
+    padding: 0 80px;
+    margin-top: 40px;
+  }
+
+  .privacyContainer {
+    max-width: 1194px;
+    margin: 0 auto;
+    padding: 10px 40px;
+  }
+
+  .privacyHeadTitle {
+    font-size: 1.5rem;
+  }
+  .privacyHeadText {
+    font-size: 1.25rem;
+  }
+
+  .privacyArrowLink {
+    display: none;
+  }
+  .privacyItem {
+    margin-bottom: 40px;
+  }
+  .privacyInner h3 {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+  }
+  .privacyText {
+    font-size: 20px;
+  }
+  .privacyUpdatedAt {
+    font-size: 1.25rem;
+  }
+
+  .privacyHeader {
+    width: 100%;
+  }
+  .closeIcon {
+    display: none;
+  }
+}
+
+@media (min-width: 1920px) {
+  .privacyHeadTitle {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 2.25rem;
+    line-height: 120%;
+    margin-bottom: 70px;
+  }
+
+  .privacyHeadText {
+    font-size: 1.75rem;
+    margin-bottom: 40px;
+  }
+
+  .privacyContainer {
+    max-width: 1780px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .privacyStyled {
+    padding: 0 20px;
+  }
+  .privacyInner {
+    padding: 20px;
+  }
+
+  .privacyArrowLink {
+    display: none;
+  }
+  .privacyItem {
+    margin-bottom: 40px;
+  }
+  .privacyInner h3 {
+    font-size: 1.5rem;
+    margin-bottom: 60px;
+  }
+  .privacyText {
+    font-size: 1.75rem;
+  }
+  .privacyUpdatedAt {
+    font-size: 1.75rem;
+  }
+
+  .privacyHeader {
+    width: 100%;
+  }
+  .headerWrapper {
+    margin: 0 auto;
+  }
+
+  .closeIcon {
+    display: none;
+  }
+}

@@ -1,0 +1,64 @@
+.landingsStyled ul {
+  list-style-type: decimal; /* shows 1, 2, 3… */
+  padding-left: 1.5rem; /* add spacing for numbers */
+  color: #3c3adf;
+}
+
+.landingsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 19px;
+
+  max-width: 1780px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 1.5rem;
+  line-height: 160%;
+  letter-spacing: 0%;
+  margin-bottom: 40px;
+}
+
+.landingsStyled li {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 1.25rem;
+  line-height: 160%;
+  letter-spacing: 0%;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.container {
+  max-width: 1780px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 66px 100px;
+}
+
+@media (max-width: 480px) {
+  .landingsHeader svg {
+    max-width: 87px;
+  }
+
+  .title {
+    font-size: 1rem;
+  }
+
+  .landingsStyled li {
+    font-size: 0.75rem;
+  }
+
+  .container {
+    padding: 35px 40px;
+  }
+}

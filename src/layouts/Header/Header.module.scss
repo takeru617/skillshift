@@ -1,0 +1,153 @@
+.headerStyled {
+  padding: 10px 0;
+  position: relative;
+  z-index: 1000;
+}
+
+.headerInner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.headerLogo svg {
+  width: 90px;
+  height: 18px;
+}
+
+.burgerLine {
+  height: 3px;
+  background-color: #fff;
+  border-radius: 2px;
+  margin: 0 auto;
+  width: 18px;
+}
+
+.headerContainer {
+  max-width: 1792px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.headerContacts {
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+
+  gap: 8px;
+}
+
+.headerPhoneNumber {
+  font-family: 'Lato', sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #3b46e0;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+.headerContacts svg {
+  width: 20px;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+
+@media (min-width: 768px) {
+  .headerStyled {
+    padding: 11px 0;
+  }
+  .headerContainer {
+    max-width: 761px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  .headerContacts {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .headerPhoneNumber {
+    font-size: 1.25rem;
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .headerLogo svg {
+    width: 182px;
+    height: 37px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .headerStyled {
+    padding: 21.5px 0;
+  }
+  .headerContainer {
+    max-width: 1194px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  .headerContacts {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .burger {
+    display: none;
+  }
+
+  .headerLogo svg {
+    width: 182px;
+    height: 37px;
+  }
+}
+@media (min-width: 1920px) {
+  .headerStyled {
+    padding: 31.5px 0 21.5px 0;
+  }
+
+  .headerContacts {
+    flex-direction: row;
+  }
+
+  .headerContainer {
+    max-width: 1780px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+    overflow: visible;
+  }
+
+  .headerPhoneNumber {
+    font-size: 2rem;
+  }
+
+  .headerLogo svg {
+    width: 182px;
+    height: 37px;
+  }
+
+  .headerContacts svg {
+    width: 40px;
+  }
+
+  .headerContent {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+}

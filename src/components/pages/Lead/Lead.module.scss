@@ -1,0 +1,151 @@
+.leadStyled {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.leadLogo {
+  margin-bottom: 32px;
+  svg {
+    width: 151px;
+    height: auto;
+  }
+}
+
+.leadTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 44px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.leadTitle span {
+  color: #3c3adf;
+}
+
+.leadInner {
+  max-width: 797px;
+  padding: 10px;
+}
+
+.leadBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.checkboxWrapper {
+  margin-top: 49px;
+  max-width: 393px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+}
+.checkboxWrapper a {
+  color: #3c3adf;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.checkbox {
+  margin-right: 15px;
+
+  width: 40px;
+  height: 23px;
+}
+
+.errorMessage {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.leadInfo {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.timeButtons {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.timeButton {
+  text-align: center;
+  width: 355px;
+  height: 44px;
+  border-radius: 16px;
+  border-width: 1px;
+  padding: 10px;
+  border: 1px solid #3c3adf;
+
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: #3c3adf;
+}
+
+@media (max-width: 450px) {
+  .leadStyled {
+    padding: 10px;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .leadLogo {
+    margin-bottom: 24px;
+
+    svg {
+      width: 87px;
+    }
+  }
+
+  .leadTitle {
+    font-size: 28px;
+    line-height: 130%;
+    margin-bottom: 32px;
+    padding: 0 10px;
+  }
+
+  .leadInner {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .leadInfo {
+    font-size: 16px;
+    line-height: 150%;
+    margin-top: 32px;
+    margin-bottom: 32px;
+    padding: 0 10px;
+  }
+
+  .timeButtons {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .timeButton {
+    width: 100%;
+    font-size: 1rem;
+    height: 44px;
+    padding: 8px;
+  }
+}
