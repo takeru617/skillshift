@@ -12,6 +12,9 @@ export const About = () => {
             <div className={styles.aboutCardContent}>
               <div className={styles.aboutCardTitle}>{item.title}</div>
               <div className={styles.aboutCardText}>{item.text}</div>
+              <button>Discount</button>
+              <button>Category</button>
+              <button>Role</button>
             </div>
           </li>
         ))}
