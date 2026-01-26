@@ -21,9 +21,6 @@ export const About = () => {
   };
 
   const cards = useAboutCards();
-
-
-  useEffect(()=>{
      handlePartnerClick({
                     discountId: 'DISCOUNT456',
                     categoryId: 'CAT002',
@@ -31,7 +28,8 @@ export const About = () => {
                   })
 
                   console.log("lol cl")
-  })
+
+
 
   return (
     <section className={styles.aboutStyled}>
