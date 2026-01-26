@@ -2,6 +2,7 @@ import styles from './About.module.scss';
 import { useAboutCards } from './About.data';
 
 export const About = () => {
+  const handlePartnerClick = (discountId, categoryId, roleId) => {   window.gtag('event', 'partner_click', { discount_id: discountId, category_id: categoryId, role_id: roleId, }); };
   const cards = useAboutCards();
   return (
     <section className={styles.aboutStyled}>
@@ -12,9 +13,17 @@ export const About = () => {
             <div className={styles.aboutCardContent}>
               <div className={styles.aboutCardTitle}>{item.title}</div>
               <div className={styles.aboutCardText}>{item.text}</div>
-              <button>Discount</button>
-              <button>Category</button>
-              <button>Role</button>
+ <button onClick={() => handlePartnerClick('DISCOUNT123', 'CAT001', 'ROLE_A')}>
+        Discount
+      </button>
+
+      <button onClick={() => handlePartnerClick('DISCOUNT456', 'CAT002', 'ROLE_B')}>
+        Role
+      </button>
+
+      <button onClick={() => handlePartnerClick('DISCOUNT789', 'CAT003', 'ROLE_C')}>
+        Category
+      </button>
             </div>
           </li>
         ))}
