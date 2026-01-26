@@ -30,7 +30,7 @@ export const About = () => {
                     roleId: 'ROLE_B',
                   })
 
-                  console.log("lol clicked")
+                  console.log("lol cl")
   })
 
   return (
