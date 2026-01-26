@@ -21,15 +21,16 @@ export const About = () => {
   };
 
   const cards = useAboutCards();
-     handlePartnerClick({
-                    discountId: 'DISCOUNT456',
-                    categoryId: 'CAT002',
-                    roleId: 'ROLE_B',
-                  })
 
-                  console.log("lol cl")
-
-
+  // ✅ Run once on mount
+  useEffect(() => {
+    handlePartnerClick({
+      discountId: 'DISCOUNT456',
+      categoryId: 'CAT002',
+      roleId: 'ROLE_B',
+    });
+    console.log('Clicked on mount');
+  }, []);
 
   return (
     <section className={styles.aboutStyled}>
@@ -62,7 +63,7 @@ export const About = () => {
                   })
                 }
               >
-                Role
+                Rolesdsds
               </button>
 
               <button
