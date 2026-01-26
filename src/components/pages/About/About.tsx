@@ -1,9 +1,26 @@
 import styles from './About.module.scss';
 import { useAboutCards } from './About.data';
 
+// Define a local type for the click handler parameters
+interface PartnerClickParams {
+  discountId: string;
+  categoryId: string;
+  roleId: string;
+}
+
 export const About = () => {
-  const handlePartnerClick = (discountId, categoryId, roleId) => {   window.gtag('event', 'partner_click', { discount_id: discountId, category_id: categoryId, role_id: roleId, }); };
+  const handlePartnerClick = ({ discountId, categoryId, roleId }: PartnerClickParams) => {
+    if (typeof window !== 'undefined' && typeof window.gtag !== 'undefined') {
+      window.gtag('event', 'partner_click', {
+        discount_id: discountId,
+        category_id: categoryId,
+        role_id: roleId,
+      });
+    }
+  };
+
   const cards = useAboutCards();
+
   return (
     <section className={styles.aboutStyled}>
       <ul className={styles.aboutList}>
@@ -13,17 +30,42 @@ export const About = () => {
             <div className={styles.aboutCardContent}>
               <div className={styles.aboutCardTitle}>{item.title}</div>
               <div className={styles.aboutCardText}>{item.text}</div>
- <button onClick={() => handlePartnerClick('DISCOUNT123', 'CAT001', 'ROLE_A')}>
-        Discount
-      </button>
 
-      <button onClick={() => handlePartnerClick('DISCOUNT456', 'CAT002', 'ROLE_B')}>
-        Role
-      </button>
+              <button
+                onClick={() =>
+                  handlePartnerClick({
+                    discountId: 'DISCOUNT123',
+                    categoryId: 'CAT001',
+                    roleId: 'ROLE_A',
+                  })
+                }
+              >
+                Discount
+              </button>
 
-      <button onClick={() => handlePartnerClick('DISCOUNT789', 'CAT003', 'ROLE_C')}>
-        Category
-      </button>
+              <button
+                onClick={() =>
+                  handlePartnerClick({
+                    discountId: 'DISCOUNT456',
+                    categoryId: 'CAT002',
+                    roleId: 'ROLE_B',
+                  })
+                }
+              >
+                Role
+              </button>
+
+              <button
+                onClick={() =>
+                  handlePartnerClick({
+                    discountId: 'DISCOUNT789',
+                    categoryId: 'CAT003',
+                    roleId: 'ROLE_C',
+                  })
+                }
+              >
+                Category
+              </button>
             </div>
           </li>
         ))}
