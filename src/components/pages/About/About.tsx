@@ -1,5 +1,6 @@
 import styles from './About.module.scss';
 import { useAboutCards } from './About.data';
+import { useEffect } from 'react';
 
 // Define a local type for the click handler parameters
 interface PartnerClickParams {
@@ -20,6 +21,17 @@ export const About = () => {
   };
 
   const cards = useAboutCards();
+
+
+  useEffect(()=>{
+     handlePartnerClick({
+                    discountId: 'DISCOUNT456',
+                    categoryId: 'CAT002',
+                    roleId: 'ROLE_B',
+                  })
+
+                  console.log("lol clicked")
+  })
 
   return (
     <section className={styles.aboutStyled}>
